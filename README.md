@@ -52,6 +52,8 @@ A lightweight REST API project focused on backend development and web services.
 
 I also work on private projects involving networking, virtualization, cloud infrastructure, and AI model evaluation.
 
+I am a bit distracted most of the time so I don't have a lot of cool projects to show off. Maybe when i'm in uni.
+
 ## Education & Future Plans
 
 I'm currently completing my apprenticeship as an IT specialist in Platform Development (Informatiker EFZ).
