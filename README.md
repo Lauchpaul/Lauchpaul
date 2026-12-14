@@ -48,7 +48,11 @@ A small project exploring Kubernetes deployments, container orchestration, and i
 
 **[Simple Time REST API](https://github.com/Lauchpaul/simple-time-rest-api)**
 
-A lightweight REST API project focused on backend development and web services.
+A lightweight REST API project focused on backend development and web services. I tried to deepen my Python and coding knowledge.
+
+**[STTP](https://github.com/Lauchpaul/STTP-Suite)**
+
+A project which I made in the first year of apprenticeship, Its a bit embarrassing to show but I was proud of this project back then. 
 
 I also work on private projects involving networking, virtualization, cloud infrastructure, and AI model evaluation.
 
