@@ -1,15 +1,81 @@
-# 💫 About Me:
-🔭 I’m currently working on mastering WireGuard VPNs and deep-diving into Containerlab for network simulations  <br>🌱 I’m currently learning containerized networking, automation and infrastructure engineering  <br>💬 Ask me about Linux, networking, VPNs, AWS, virtualization or weird internet protocols  <br>⚡ Fun fact: I can name you almost every tank from WW2
+# Leon Schmid
 
+**IT Apprentice | Platform Engineering | Cloud Infrastructure**
 
-# 💻 Tech Stack:
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=lauchpaul&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=lauchpaul&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=lauchpaul&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I'm an IT apprentice from Switzerland, currently completing my Federal VET Diploma (EFZ) in Platform Development.
 
----
-[![](https://komarev.com/ghpvc/?username=lauchpaul&icon=0&color=0)](https://visitcount.itsvg.in)
+My main interests are cloud computing, networking, virtualization, and infrastructure engineering. I enjoy working with complex systems, understanding how they operate, and finding practical solutions to technical problems.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm particularly interested in AWS, distributed systems, and infrastructure automation.
+
+## Technical Skills
+
+**Cloud & Infrastructure**
+- Amazon Web Services (AWS)
+- Docker & Kubernetes
+- Proxmox VE & VMware
+- Virtualization and containerization
+- Infrastructure automation
+
+**Systems & Networking**
+- Linux & Windows Server
+- Active Directory & Group Policy
+- TCP/IP, DNS, DHCP, VLANs
+- WireGuard, pfSense & Fortinet
+- Network monitoring and troubleshooting
+
+**Programming & Tools**
+- Python, Bash & PowerShell
+- Git & GitHub
+- Flask & REST APIs
+- Nginx & Apache
+- MySQL & MariaDB
+
+## Certifications
+
+| Certification | Issued |
+|---|---|
+| AWS Certified Cloud Practitioner (CLF-C02) | June 2026 |
+| AWS Certified AI Practitioner (AIF-C01) | November 2026 |
+
+Currently studying for the **AWS Certified Solutions Architect – Associate (SAA-C03)**.
+
+## Projects
+
+**[Kubernetes Resilience Demo](https://github.com/Lauchpaul/k8s-resilience-demo)**
+
+A small project exploring Kubernetes deployments, container orchestration, and infrastructure resilience.
+
+**[Simple Time REST API](https://github.com/Lauchpaul/simple-time-rest-api)**
+
+A lightweight REST API project focused on backend development and web services.
+
+I also work on private projects involving networking, virtualization, cloud infrastructure, and AI model evaluation.
+
+## Education & Future Plans
+
+I'm currently completing my apprenticeship as an IT specialist in Platform Development (Informatiker EFZ).
+
+My next step is a degree in Computer Science at a Higher Technical School (HF), followed by further university studies.
+
+My long-term goal is to pursue a Master's degree and eventually a doctorate, with an interest in academic research and teaching.
+
+Areas I'm particularly interested in:
+
+- Distributed systems
+- Cloud architecture and infrastructure
+- Computer networking
+- Artificial intelligence and machine learning
+- Systems engineering
+
+## Beyond IT
+
+Outside of IT, I'm interested in mathematics, chess, military history, and engineering.
+
+I also enjoy experimenting with hardware, building small projects, and learning about technologies outside my main field.
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lauchpaul&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lauchpaul&layout=compact&theme=github_dark&hide_border=true)
